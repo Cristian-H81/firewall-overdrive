@@ -1,33 +1,100 @@
-# FIREWALL // OVERDRIVE
+<div align="center">
 
-**FIREWALL // OVERDRIVE** es un *shooter* arcade **ASCII OLED** 100 % *offline*, disponible tanto en versión **Web (HTML único)** como en **APK nativo para Android** (sin permiso de Internet).
+```text
+███████╗██╗██████╗ ███████╗██╗    ██╗ █████╗ ██╗     ██╗
+██╔════╝██║██╔══██╗██╔════╝██║    ██║██╔══██╗██║     ██║
+█████╗  ██║██████╔╝█████╗  ██║ █╗ ██║███████║██║     ██║
+██╔══╝  ██║██╔══██╗██╔══╝  ██║███╗██║██╔══██║██║     ██║
+██║     ██║██║  ██║███████╗╚███╔███╔╝██║  ██║███████╗███████╗
+╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝ ╚══╝╚══╝ ╚═╝  ╚═╝╚══════╝╚══════╝
+             //  O V E R D R I V E   [ v1.3.1 ]  //
+```
 
-## Jugar ahora
+**Shooter arcade ASCII OLED · 100 % offline · Web + Android APK**
 
-- **En navegador (GitHub Pages):** [https://cristian-h81.github.io/firewall-overdrive/](https://cristian-h81.github.io/firewall-overdrive/)
-- **En local:** descarga `index.html` y ábrelo directamente en cualquier navegador moderno (PC o móvil), sin servidores ni conexión.
-- **En Android (APK):** descarga [`FIREWALL_OVERDRIVE.apk`](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL_OVERDRIVE.apk) (o desde la pestaña de [Releases](https://github.com/Cristian-H81/firewall-overdrive/releases/tag/v1.3.1)).
+![Version](https://img.shields.io/badge/VERSION-v1.3.1-FF1E42?style=flat-square&labelColor=000000)
+![Offline](https://img.shields.io/badge/MODO-100%25%20OFFLINE-FFFFFF?style=flat-square&labelColor=000000)
+![Internet](https://img.shields.io/badge/INTERNET-0%20PERMISOS-FF1E42?style=flat-square&labelColor=000000)
+![Platforms](https://img.shields.io/badge/PLAT-ANDROID%20APK%20%2B%20WEB-FFFFFF?style=flat-square&labelColor=000000)
+![Palettes](https://img.shields.io/badge/OLED-8%20PALETAS-FF1E42?style=flat-square&labelColor=000000)
+![Ships](https://img.shields.io/badge/HANGAR-10%20NAVES-FFFFFF?style=flat-square&labelColor=000000)
 
-> **Privacidad / Seguridad:** La aplicación Android es **100 % offline** y **no solicita permiso de Internet**.
+<br>
 
-## Novedades de la versión `v1.3.1` (`versionCode 7`)
+[**`[ ▶ JUGAR ONLINE ]`**](https://cristian-h81.github.io/firewall-overdrive/) &nbsp;&nbsp; [**`[ ↓ DESCARGAR APK v1.3.1 ]`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL-OVERDRIVE.apk) &nbsp;&nbsp; [**`[ 📁 REPO ]`**](https://github.com/Cristian-H81/firewall-overdrive)
 
-- **10 naves ASCII Micro-HD**, incluyendo las nuevas naves gratuitas **`AINO`** (corazón) y **`CHOPPER`** (gatito), con correcciones en el hangar.
-- **18 módulos roguelite** sin repeticiones vacías.
-- **5 skins vistosas** para personalizar tu experiencia.
-- **8 pistas techno** integradas con reproductor estilo Spotify.
-- **Selector de `HITBOX ENEMIGOS`** para ajustar el reto y la lectura visual.
-- **8 paletas OLED** optimizadas para alto contraste en pantallas oscuras.
-- **100 % offline**, sin anuncios, sin telemetría y sin permiso de Internet.
+</div>
 
-## Contenido del repositorio
+---
 
-- `index.html` — Versión Web/HTML autocontenida (`v1.3.1`), lista para GitHub Pages y juego offline.
-- `FIREWALL_OVERDRIVE.apk` — Paquete de instalación para Android (`v1.3.1`, `versionCode 7`).
-- `README.md` — Documentación del proyecto y notas de versión.
+```text
+// HANGAR NAVES ASCII (10 UNIDADES MICRO-HD)
+```
 
-## Instalación del APK en Android
+| Nave | Rol / Especialidad | Coste |
+| :--- | :--- | :---: |
+| `NODE-01` | Equilibrada · Núcleo estándar | `0 B` |
+| `TANK-99` | Blindada · Disparo pesado | `350 B` |
+| `PULSE-MK` | Ráfaga estable · Alta cadencia | `550 B` |
+| `VEX-FAST` | Ultra rápida · Doble ráfaga | `600 B` |
+| `GHOST-7` | Ultraligera · Críticos altos | `780 B` |
+| `SNIPER-X` | Largo alcance · Perforante +2 | `950 B` |
+| `DRONE-08` | +1 Dron inicial · Imán +40 % | `1050 B` |
+| `TITAN-X` | Acorazada · Doble cañón | `1350 B` |
+| **`AINO`** | **Corazón OLED · Imán amplio** | **`0 B`** |
+| **`CHOPPER`** | **Gatito ágil · Crítico + Cadencia** | **`0 B`** |
 
-1. Descarga `FIREWALL_OVERDRIVE.apk` en tu móvil.
-2. Abre el archivo y acepta la instalación desde orígenes desconocidos si Android lo solicita.
-3. ¡Listo! El juego funciona completamente sin conexión.
+```text
+      [ AINO :: 0 B ]              [ CHOPPER :: 0 B ]
+        .:::.   .:::.                  /\_/\
+       :::::::.:::::::                ( o.o )
+       :::::::::::::::                 > ^ <
+        ':::::::::::'                 /|   |\
+          ':::::::'                  (_|   |_)
+            ':::'
+```
+
+```text
+// MÓDULOS ROGUELITE (18)
+```
+> 18 mejoras acumulables entre oleadas **sin repeticiones vacías**. Construye sinergias de cadencia, daño crítico, perforación, imán de Bytes, escudos y drones.
+
+```text
+// 5 SKINS DE DISPARO
+```
+`[ STD ]` · `[ PULSO ]` · `[ MATRIZ ]` · `[ RAYO ]` · `[ NÚCLEO ]`
+
+```text
+// 8 PISTAS TECHNO
+```
+> Banda sonora techno integrada (8 pistas) con **reproductor estilo Spotify** para cambiar de tema o ajustar el ambiente sin salir de la partida.
+
+```text
+// 8 PALETAS OLED
+```
+> 8 temas de alto contraste pensados para fondo negro puro (`#000000`), lectura limpia y ahorro de batería en pantallas OLED.
+
+```text
+// HITBOX ENEMIGOS
+```
+> Selector configurable de **`HITBOX ENEMIGOS`** para ajustar la precisión y visibilidad del impacto en combate.
+
+```text
+// INSTALACIÓN APK (ANDROID · v1.3.1 · versionCode 7)
+```
+1. Descarga [**`FIREWALL-OVERDRIVE.apk`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL-OVERDRIVE.apk) (`~69 KB`).
+2. Ábrelo en tu móvil Android y acepta instalar desde orígenes desconocidos si el sistema lo pide.
+3. Juega **100 % offline**: sin anuncios, sin telemetría y **sin permiso de Internet**.
+
+```text
+// EJECUCIÓN LOCAL (WEB / PC / MÓVIL)
+```
+Descarga [`index.html`](./index.html) y ábrelo en cualquier navegador moderno, o entra directo en [**cristian-h81.github.io/firewall-overdrive**](https://cristian-h81.github.io/firewall-overdrive/).
+
+---
+
+<div align="center">
+
+`[ STATUS: ONLINE :: BUILD v1.3.1 (versionCode 7) :: ZERO TELEMETRY ]`
+
+</div>
