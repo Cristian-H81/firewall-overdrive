@@ -21,7 +21,7 @@
 
 <br>
 
-[**`[ ▶ JUGAR ONLINE ]`**](https://cristian-h81.github.io/firewall-overdrive/) &nbsp;&nbsp; [**`[ ↓ DESCARGAR APK v1.3.1 ]`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL-OVERDRIVE.apk) &nbsp;&nbsp; [**`[ 📁 REPO ]`**](https://github.com/Cristian-H81/firewall-overdrive)
+[**`[ ▶ JUGAR ONLINE ]`**](https://cristian-h81.github.io/firewall-overdrive/) &nbsp;&nbsp; [**`[ ↓ DESCARGAR APK v1.3.1 ]`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL_OVERDRIVE.apk) &nbsp;&nbsp; [**`[ 📁 REPO ]`**](https://github.com/Cristian-H81/firewall-overdrive)
 
 </div>
 
@@ -82,7 +82,7 @@
 ```text
 // INSTALACIÓN APK (ANDROID · v1.3.1 · versionCode 7)
 ```
-1. Descarga [**`FIREWALL-OVERDRIVE.apk`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL-OVERDRIVE.apk) (`~69 KB`).
+1. Descarga [**`FIREWALL_OVERDRIVE.apk`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL_OVERDRIVE.apk) (`~69 KB`).
 2. Ábrelo en tu móvil Android y acepta instalar desde orígenes desconocidos si el sistema lo pide.
 3. Juega **100 % offline**: sin anuncios, sin telemetría y **sin permiso de Internet**.
 
