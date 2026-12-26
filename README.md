@@ -7,12 +7,12 @@
 ██╔══╝  ██║██╔══██╗██╔══╝  ██║███╗██║██╔══██║██║     ██║
 ██║     ██║██║  ██║███████╗╚███╔███╔╝██║  ██║███████╗███████╗
 ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝ ╚══╝╚══╝ ╚═╝  ╚═╝╚══════╝╚══════╝
-             //  O V E R D R I V E   [ v1.5.0 ]  //
+             //  O V E R D R I V E   [ v1.6.1 ]  //
 ```
 
-**Shooter arcade ASCII OLED & HD 3D · 100 % offline · Web + Android APK**
+**Shooter arcade ASCII OLED & Low-Poly 3D · 100 % offline · Web + Android APK**
 
-![Version](https://img.shields.io/badge/VERSION-v1.5.0-FF1E42?style=flat-square&labelColor=000000)
+![Version](https://img.shields.io/badge/VERSION-v1.6.1-FF1E42?style=flat-square&labelColor=000000)
 ![Engine](https://img.shields.io/badge/MOTOR-ASCII%20%2F%20HD%203D-FFFFFF?style=flat-square&labelColor=000000)
 ![Offline](https://img.shields.io/badge/MODO-100%25%20OFFLINE-FF1E42?style=flat-square&labelColor=000000)
 ![Internet](https://img.shields.io/badge/INTERNET-0%20PERMISOS-FFFFFF?style=flat-square&labelColor=000000)
@@ -22,20 +22,21 @@
 
 <br>
 
-[**`[ ▶ JUGAR ONLINE ]`**](https://cristian-h81.github.io/firewall-overdrive/) &nbsp;&nbsp; [**`[ ↓ DESCARGAR APK v1.5.0 ]`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL_OVERDRIVE.apk) &nbsp;&nbsp; [**`[ 📁 REPO ]`**](https://github.com/Cristian-H81/firewall-overdrive)
+[**`[ ▶ JUGAR ONLINE ]`**](https://cristian-h81.github.io/firewall-overdrive/) &nbsp;&nbsp; [**`[ ↓ DESCARGAR APK v1.6.1 ]`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL_OVERDRIVE.apk) &nbsp;&nbsp; [**`[ 📁 REPO ]`**](https://github.com/Cristian-H81/firewall-overdrive)
 
 </div>
 
 ---
 
 ```text
-// MOTOR DUAL: ASCII ⇄ HD 3D   [ OVERHAUL v1.5.0 ]
+// MOTOR DUAL: ASCII ⇄ HD 3D   [ v1.6.1 · LOW-POLY 3D 60 FPS ]
 ```
-> Al activar **`HD 3D`** desde **`[ CONFIG ]`**, en `v1.5.0` **se transforma toda la interfaz en vivo**:
+> En **`[ CONFIG ]`** puedes alternar en vivo entre el modo terminal clásico **`ASCII`** y el nuevo motor **`HD 3D`**:
 >
-> - **Rediseño completo de UI (`HD 3D`):** estética sci-fi/cyberpunk *glassmorphism*, tipografía moderna del sistema, tarjetas con bordes redondeados y *blur*, botones con relieve 3D, HUD en cápsulas flotantes, reproductor de música tipo cristal y cartas de mejora AAA.
-> - **Mejoras del canvas 3D:** inclinación/alabeo dinámico al mover la nave, luces de navegación en las alas, destellos cristalinos orbitando en **`AINO`**, ecualizador 3D reactivo y viñeta cinematográfica (además de gradientes metálicos, iluminación direccional, cabinas de cristal y túnel en perspectiva 3D).
-> - **Sin renunciar al clásico:** el modo terminal **`ASCII`** original, la jugabilidad, las hitboxes y el guardado **100 % offline** se mantienen intactos.
+> - **HUD táctico sci-fi anguloso en negro OLED `#000000`:** cortes biselados a 45° (`clip-path`), cabecera vectorial `FIREWALL // OVERDRIVE // 3D KERNEL` y barras segmentadas tácticas (HP, Escudo, Jefe y EMP).
+> - **Motor Low-Poly 3D real (`60 fps` optimizado):** proyección de vértices/caras con iluminación dinámica, **0 `shadowBlur`**, sin `backdrop-filter: blur()`, túnel octagonal 3D reactivo al techno y **cero ASCII residual en partida** (drones, cubos de Bytes, power-ups, balas enemigas, ondas, retícula, joystick y metralla en 3D).
+> - **Backup de progreso en `[ CONFIG ]`:** **`EXPORTAR / IMPORTAR`** en base64 para no perder Bytes, naves ni récords.
+> - **Sin renunciar al clásico:** el modo terminal **`ASCII`**, la jugabilidad, las hitboxes y el guardado **100 % offline** se mantienen intactos.
 
 ---
 
@@ -79,7 +80,7 @@
 ```text
 // 8 PISTAS TECHNO
 ```
-> Banda sonora techno integrada (8 pistas) con **reproductor estilo Spotify** (tipo cristal en `HD 3D`) para cambiar de tema o ajustar el ambiente sin salir de la partida.
+> Banda sonora techno integrada (8 pistas) con **reproductor estilo Spotify** para cambiar de tema o ajustar el ambiente sin salir de la partida.
 
 ```text
 // 8 PALETAS OLED
@@ -92,7 +93,7 @@
 > Selector configurable de **`HITBOX ENEMIGOS`** para ajustar la precisión y visibilidad del impacto en combate.
 
 ```text
-// INSTALACIÓN APK (ANDROID · v1.5.0 · versionCode 9)
+// INSTALACIÓN APK (ANDROID · v1.6.1 · versionCode 11)
 ```
 1. Descarga [**`FIREWALL_OVERDRIVE.apk`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL_OVERDRIVE.apk).
 2. Ábrelo en tu móvil Android y acepta instalar desde orígenes desconocidos si el sistema lo pide.
@@ -107,6 +108,6 @@ Descarga [`index.html`](./index.html) y ábrelo en cualquier navegador moderno, 
 
 <div align="center">
 
-`[ STATUS: ONLINE :: BUILD v1.5.0 (versionCode 9) :: ASCII / HD 3D :: ZERO TELEMETRY ]`
+`[ STATUS: ONLINE :: BUILD v1.6.1 (versionCode 11) :: ASCII / LOW-POLY 3D :: ZERO TELEMETRY ]`
 
 </div>
