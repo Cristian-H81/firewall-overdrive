@@ -7,12 +7,12 @@
 ██╔══╝  ██║██╔══██╗██╔══╝  ██║███╗██║██╔══██║██║     ██║
 ██║     ██║██║  ██║███████╗╚███╔███╔╝██║  ██║███████╗███████╗
 ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝ ╚══╝╚══╝ ╚═╝  ╚═╝╚══════╝╚══════╝
-             //  O V E R D R I V E   [ v1.4.0 ]  //
+             //  O V E R D R I V E   [ v1.5.0 ]  //
 ```
 
 **Shooter arcade ASCII OLED & HD 3D · 100 % offline · Web + Android APK**
 
-![Version](https://img.shields.io/badge/VERSION-v1.4.0-FF1E42?style=flat-square&labelColor=000000)
+![Version](https://img.shields.io/badge/VERSION-v1.5.0-FF1E42?style=flat-square&labelColor=000000)
 ![Engine](https://img.shields.io/badge/MOTOR-ASCII%20%2F%20HD%203D-FFFFFF?style=flat-square&labelColor=000000)
 ![Offline](https://img.shields.io/badge/MODO-100%25%20OFFLINE-FF1E42?style=flat-square&labelColor=000000)
 ![Internet](https://img.shields.io/badge/INTERNET-0%20PERMISOS-FFFFFF?style=flat-square&labelColor=000000)
@@ -22,18 +22,20 @@
 
 <br>
 
-[**`[ ▶ JUGAR ONLINE ]`**](https://cristian-h81.github.io/firewall-overdrive/) &nbsp;&nbsp; [**`[ ↓ DESCARGAR APK v1.4.0 ]`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL_OVERDRIVE.apk) &nbsp;&nbsp; [**`[ 📁 REPO ]`**](https://github.com/Cristian-H81/firewall-overdrive)
+[**`[ ▶ JUGAR ONLINE ]`**](https://cristian-h81.github.io/firewall-overdrive/) &nbsp;&nbsp; [**`[ ↓ DESCARGAR APK v1.5.0 ]`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL_OVERDRIVE.apk) &nbsp;&nbsp; [**`[ 📁 REPO ]`**](https://github.com/Cristian-H81/firewall-overdrive)
 
 </div>
 
 ---
 
 ```text
-// MOTOR DUAL: ASCII ⇄ HD 3D   [ NUEVO EN v1.4.0 ]
+// MOTOR DUAL: ASCII ⇄ HD 3D   [ OVERHAUL v1.5.0 ]
 ```
-> En **`[ CONFIG ]`** tienes ahora un **interruptor en vivo** para alternar **sin reiniciar la partida** entre el modo clásico **ASCII Micro-HD** y los nuevos **gráficos volumétricos HD 3D** (gradientes metálicos, iluminación direccional, biseles, cabinas de cristal, sombras, túnel en perspectiva 3D, corazón **`AINO`** tipo joya y gatito **`CHOPPER`** esculpido).
+> Al activar **`HD 3D`** desde **`[ CONFIG ]`**, en `v1.5.0` **se transforma toda la interfaz en vivo**:
 >
-> La jugabilidad, las hitboxes y el guardado *offline* se mantienen **100 % idénticos** en ambos modos.
+> - **Rediseño completo de UI (`HD 3D`):** estética sci-fi/cyberpunk *glassmorphism*, tipografía moderna del sistema, tarjetas con bordes redondeados y *blur*, botones con relieve 3D, HUD en cápsulas flotantes, reproductor de música tipo cristal y cartas de mejora AAA.
+> - **Mejoras del canvas 3D:** inclinación/alabeo dinámico al mover la nave, luces de navegación en las alas, destellos cristalinos orbitando en **`AINO`**, ecualizador 3D reactivo y viñeta cinematográfica (además de gradientes metálicos, iluminación direccional, cabinas de cristal y túnel en perspectiva 3D).
+> - **Sin renunciar al clásico:** el modo terminal **`ASCII`** original, la jugabilidad, las hitboxes y el guardado **100 % offline** se mantienen intactos.
 
 ---
 
@@ -77,7 +79,7 @@
 ```text
 // 8 PISTAS TECHNO
 ```
-> Banda sonora techno integrada (8 pistas) con **reproductor estilo Spotify** para cambiar de tema o ajustar el ambiente sin salir de la partida.
+> Banda sonora techno integrada (8 pistas) con **reproductor estilo Spotify** (tipo cristal en `HD 3D`) para cambiar de tema o ajustar el ambiente sin salir de la partida.
 
 ```text
 // 8 PALETAS OLED
@@ -90,7 +92,7 @@
 > Selector configurable de **`HITBOX ENEMIGOS`** para ajustar la precisión y visibilidad del impacto en combate.
 
 ```text
-// INSTALACIÓN APK (ANDROID · v1.4.0 · versionCode 8)
+// INSTALACIÓN APK (ANDROID · v1.5.0 · versionCode 9)
 ```
 1. Descarga [**`FIREWALL_OVERDRIVE.apk`**](https://github.com/Cristian-H81/firewall-overdrive/raw/main/FIREWALL_OVERDRIVE.apk).
 2. Ábrelo en tu móvil Android y acepta instalar desde orígenes desconocidos si el sistema lo pide.
@@ -105,6 +107,6 @@ Descarga [`index.html`](./index.html) y ábrelo en cualquier navegador moderno, 
 
 <div align="center">
 
-`[ STATUS: ONLINE :: BUILD v1.4.0 (versionCode 8) :: ASCII / HD 3D :: ZERO TELEMETRY ]`
+`[ STATUS: ONLINE :: BUILD v1.5.0 (versionCode 9) :: ASCII / HD 3D :: ZERO TELEMETRY ]`
 
 </div>
